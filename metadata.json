@@ -1,0 +1,7 @@
+{
+  "name": "CyberShield Academy",
+  "description": "An interactive AI-powered cybersecurity learning platform for students at Al-Hariri Basic School.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
